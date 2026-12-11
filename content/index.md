@@ -126,7 +126,7 @@ See [[w1-intro|W1: Introduction]].
 - Nick Montfort, "[Adventure and Its Ancestors](pdf/nick-montfort-adventure.pdf)" (*Twisty Little Passages*, ch. 3)
 - Lebling, P. David, Marc S. Blank, and Timothy A. Anderson, "[Zork: A Computerized Fantasy Simulation Game](https://mud.co.uk/richard/zork.htm)" (*IEEE Computer*, April 1979, pp. 51-59)
 
-See [[w2-caves-mazes|W2: Cavees & Mazes]]
+See [[w2-caves-mazes|W2: Caves & Mazes]]
 
 ---
 
